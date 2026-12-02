@@ -1,4 +1,4 @@
-public class mathEx {
+public class MathEx {
     public static void  main(String[] args) {
         int number = 472;
         int hundreds = number / 100;

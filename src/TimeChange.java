@@ -1,4 +1,4 @@
-public class timeChange {
+public class TimeChange {
     public static void main(String[] args) {
         int globalSeconds = 3725;
         int seconds = globalSeconds % 60;
